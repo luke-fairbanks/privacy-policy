@@ -4,7 +4,7 @@ title: Gospel AI Privacy Policy
 
 # Gospel AI privacy policy
 
-Last updated: July 22, 2026
+Last updated December 2, 2026
 
 Gospel AI is operated by Faba Development / Luke Fairbanks ("we," "us"). It provides scripture and religious-content search and AI-assisted answers. Because prompts can reveal religious or philosophical beliefs, please choose carefully what you submit.
 
@@ -26,7 +26,11 @@ We use the information to authenticate accounts, provide search and AI answers, 
 
 ## AI data-sharing permission
 
-Before the first AI question or search, the mobile app asks for permission to send the question and relevant recent conversation context to our AI providers. If you choose **Not now**, the request is not sent and AI search or answer generation does not begin. You can review or turn off this permission under **Settings > Privacy > AI data sharing**. If you turn it off, the app asks again before another AI request.
+Before your first AI request, the mobile app asks for permission to share information with our AI providers. In iOS version 1.4, one permission covers answers, lesson drafts, and suggested edits. If you previously gave permission only for chat, the app asks again before using AI for lessons. Choosing **Not now** cancels that AI request. You can turn off sharing under **Settings > Privacy > AI data sharing**. The app will ask again before your next AI request.
+
+For answers, the app sends your question and relevant recent messages to our service. For a lesson draft, it sends the scripture verses and conference paragraphs you select, the audience, lesson length, and any focus you enter. For suggested edits, it sends the readings, audience, length, lesson title, opening, discussion, invitation, your edit request, and the sections you choose to revise. Our service uses OpenAI to draft the lesson or suggest changes. You decide which changes to apply.
+
+The study library stores saved readings, notebooks, notes, and lessons on your device. Gospel AI does not sync that library across devices. Private teaching notes are excluded from AI lesson requests. If you copy a note into a question, lesson focus, outline section, or edit request, that text can be sent with the request. Browsing readings and searching for talks also sends reference or search information to our service to find the requested material.
 
 Questions about religion can reveal religious or philosophical beliefs. Please avoid including names, contact information, or other sensitive personal details that are not needed for your question.
 
@@ -34,7 +38,7 @@ Questions about religion can reveal religious or philosophical beliefs. Please a
 
 - **Google Firebase** provides authentication and stores signed-in conversations and account-linked app data.
 - **Apple and Google** may provide sign-in services, depending on the method you choose.
-- **OpenAI** receives prompts and conversation context used for intent parsing or answer generation.
+- **OpenAI** receives prompts, relevant conversation context, and source material for answers, plus the lesson information described above when you request a draft or suggested edits.
 - **Hugging Face inference providers** may receive search queries or query/passage pairs for embedding or reranking.
 - **RevenueCat** receives an app-specific user identifier, product, entitlement, and subscription-event information used to provide and restore Pro access.
 - **Apple App Store or Google Play** processes purchases and manages subscriptions. Gospel AI does not receive your full payment-card details.
